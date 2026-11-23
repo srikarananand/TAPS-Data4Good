@@ -1,0 +1,361 @@
+{
+ "data": {
+  "mock_surveys": 3000,
+  "mock_survivors": 400,
+  "mock_log_entries": 3582,
+  "admin_share_actual": 0.405
+ },
+ "survey_cv": {
+  "Random forest": 0.732,
+  "Logistic regression": 0.756,
+  "Majority class": 0.071
+ },
+ "logs": {
+  "n": 3582,
+  "accuracy": 0.266,
+  "within_one": 0.734,
+  "weighted_f1": 0.142,
+  "errors": 2628,
+  "errors_too_high_share": 0.756,
+  "errors_too_low_share": 0.244
+ },
+ "majority_baseline": {
+  "phase": 2,
+  "accuracy": 0.312,
+  "within_one": 0.804
+ },
+ "confusion": [
+  [
+   0,
+   135,
+   726,
+   4,
+   0,
+   0
+  ],
+  [
+   0,
+   28,
+   1090,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   867,
+   23,
+   6,
+   0
+  ],
+  [
+   0,
+   0,
+   364,
+   58,
+   3,
+   0
+  ],
+  [
+   0,
+   0,
+   132,
+   59,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   42,
+   42,
+   0,
+   0
+  ]
+ ],
+ "rater": "lexicon (offline stand-in)",
+ "window": 3,
+ "held_out_survivors": {
+  "n_survivors_test": 120,
+  "survey_trained": {
+   "n": 1121,
+   "accuracy": 0.268,
+   "within_one": 0.758,
+   "weighted_f1": 0.149,
+   "errors": 821,
+   "errors_too_high_share": 0.784,
+   "errors_too_low_share": 0.216
+  },
+  "log_trained": {
+   "n": 1121,
+   "accuracy": 0.56,
+   "within_one": 0.901,
+   "weighted_f1": 0.536,
+   "errors": 493,
+   "errors_too_high_share": 0.318,
+   "errors_too_low_share": 0.682
+  },
+  "text_reference": {
+   "n": 1121,
+   "accuracy": 0.704,
+   "within_one": 0.957,
+   "weighted_f1": 0.703,
+   "errors": 332,
+   "errors_too_high_share": 0.476,
+   "errors_too_low_share": 0.524
+  },
+  "majority_baseline": {
+   "phase": 2,
+   "accuracy": 0.329,
+   "within_one": 0.824
+  },
+  "confusion_log_trained": [
+   [
+    170,
+    112,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    72,
+    271,
+    26,
+    0,
+    0,
+    0
+   ],
+   [
+    7,
+    106,
+    158,
+    2,
+    0,
+    0
+   ],
+   [
+    1,
+    75,
+    45,
+    12,
+    13,
+    2
+   ],
+   [
+    0,
+    11,
+    10,
+    2,
+    12,
+    2
+   ],
+   [
+    0,
+    3,
+    1,
+    1,
+    2,
+    5
+   ]
+  ]
+ },
+ "signal_sweep": [
+  {
+   "signal": 0.2,
+   "survey_trained": {
+    "n": 2721,
+    "accuracy": 0.236,
+    "within_one": 0.652,
+    "weighted_f1": 0.101,
+    "errors": 2080,
+    "errors_too_high_share": 0.72,
+    "errors_too_low_share": 0.28
+   },
+   "log_trained": {
+    "n": 2721,
+    "accuracy": 0.399,
+    "within_one": 0.834,
+    "weighted_f1": 0.355,
+    "errors": 1634,
+    "errors_too_high_share": 0.357,
+    "errors_too_low_share": 0.643
+   }
+  },
+  {
+   "signal": 0.4,
+   "survey_trained": {
+    "n": 2729,
+    "accuracy": 0.23,
+    "within_one": 0.684,
+    "weighted_f1": 0.109,
+    "errors": 2101,
+    "errors_too_high_share": 0.717,
+    "errors_too_low_share": 0.283
+   },
+   "log_trained": {
+    "n": 2729,
+    "accuracy": 0.495,
+    "within_one": 0.862,
+    "weighted_f1": 0.468,
+    "errors": 1378,
+    "errors_too_high_share": 0.379,
+    "errors_too_low_share": 0.621
+   }
+  },
+  {
+   "signal": 0.6,
+   "survey_trained": {
+    "n": 2683,
+    "accuracy": 0.258,
+    "within_one": 0.697,
+    "weighted_f1": 0.141,
+    "errors": 1991,
+    "errors_too_high_share": 0.763,
+    "errors_too_low_share": 0.237
+   },
+   "log_trained": {
+    "n": 2683,
+    "accuracy": 0.549,
+    "within_one": 0.905,
+    "weighted_f1": 0.532,
+    "errors": 1211,
+    "errors_too_high_share": 0.36,
+    "errors_too_low_share": 0.64
+   }
+  },
+  {
+   "signal": 0.8,
+   "survey_trained": {
+    "n": 2712,
+    "accuracy": 0.267,
+    "within_one": 0.747,
+    "weighted_f1": 0.16,
+    "errors": 1989,
+    "errors_too_high_share": 0.754,
+    "errors_too_low_share": 0.246
+   },
+   "log_trained": {
+    "n": 2712,
+    "accuracy": 0.592,
+    "within_one": 0.916,
+    "weighted_f1": 0.571,
+    "errors": 1107,
+    "errors_too_high_share": 0.357,
+    "errors_too_low_share": 0.643
+   }
+  },
+  {
+   "signal": 1.0,
+   "survey_trained": {
+    "n": 2696,
+    "accuracy": 0.272,
+    "within_one": 0.774,
+    "weighted_f1": 0.167,
+    "errors": 1964,
+    "errors_too_high_share": 0.716,
+    "errors_too_low_share": 0.284
+   },
+   "log_trained": {
+    "n": 2696,
+    "accuracy": 0.628,
+    "within_one": 0.929,
+    "weighted_f1": 0.6,
+    "errors": 1003,
+    "errors_too_high_share": 0.334,
+    "errors_too_low_share": 0.666
+   }
+  }
+ ],
+ "persona": [
+  {
+   "date": "2024-02-05",
+   "idx": 0,
+   "pred_phase": 2,
+   "pred_log_trained": 1,
+   "true_phase": 1
+  },
+  {
+   "date": "2024-02-26",
+   "idx": 1,
+   "pred_phase": 3,
+   "pred_log_trained": 1,
+   "true_phase": 1
+  },
+  {
+   "date": "2024-03-25",
+   "idx": 2,
+   "pred_phase": 3,
+   "pred_log_trained": 1,
+   "true_phase": 2
+  },
+  {
+   "date": "2024-04-22",
+   "idx": 3,
+   "pred_phase": 3,
+   "pred_log_trained": 3,
+   "true_phase": 3
+  },
+  {
+   "date": "2024-05-20",
+   "idx": 4,
+   "pred_phase": 3,
+   "pred_log_trained": 3,
+   "true_phase": 3
+  },
+  {
+   "date": "2024-06-24",
+   "idx": 5,
+   "pred_phase": 3,
+   "pred_log_trained": 3,
+   "true_phase": 2
+  },
+  {
+   "date": "2024-07-22",
+   "idx": 6,
+   "pred_phase": 3,
+   "pred_log_trained": 2,
+   "true_phase": 2
+  },
+  {
+   "date": "2024-08-26",
+   "idx": 7,
+   "pred_phase": 3,
+   "pred_log_trained": 3,
+   "true_phase": 3
+  },
+  {
+   "date": "2024-10-07",
+   "idx": 8,
+   "pred_phase": 3,
+   "pred_log_trained": 5,
+   "true_phase": 5
+  },
+  {
+   "date": "2024-11-18",
+   "idx": 9,
+   "pred_phase": 3,
+   "pred_log_trained": 5,
+   "true_phase": 6
+  }
+ ],
+ "reported": {
+  "survey_weighted_f1": 0.94,
+  "real_log_sample": {
+   "logs": 30,
+   "correct": 19,
+   "accuracy": 0.633,
+   "misses": 11,
+   "misses_one_phase_off": 7,
+   "of_which_too_high": 5,
+   "of_which_too_low": 2
+  },
+  "real_rows": {
+   "example_surveys": 50,
+   "test_surveys": 2950,
+   "logs": 24707
+  },
+  "source": "Data4Good team poster (real data; private)"
+ }
+}
