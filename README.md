@@ -6,6 +6,18 @@
 
 **Report:** `docs/index.html` (enable GitHub Pages on `/docs`). **Portfolio:** https://srikarananand.github.io/
 
+## What the team did, and what this rebuild adds
+
+| | What the team did (Data4Good, real data) | What this rebuild adds (mock data) |
+|---|---|---|
+| Data | Real TAPS survey responses and communication logs (private) | Synthetic surveys, logs and survivors made by a generator in `taps/mockdata.py` |
+| Reading the logs | A language model rated the survey items from each survivor's messages | An offline keyword reader (`LexiconRater`) stands in. The model code is included but was not run |
+| Phase classifier | Random forest on 9 survey variables and one engineered feature | Random forest on the 9 variables plus a composite average. The original engineered feature is not published |
+| Evidence | Weighted F1 of 0.94, and 19 of 30 hand-checked logs placed correctly | Weighted F1 of 0.73, a log-trained comparison, and results on survivors held out of training |
+| Purpose | Win the datathon with a working approach for TAPS staff | Show the method end to end without personal data, and test where it breaks |
+
+The numbers in the two columns are not comparable. The rebuild does not reproduce the team's results.
+
 ## The problem
 
 TAPS describes each survivor's path with a six-phase journey map. Placing someone on it relied on a survey, but survivors rarely fill in surveys while they often write and call. The question: can a person's emails, calls and texts place them on the map, and update it over time?

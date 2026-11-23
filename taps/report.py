@@ -125,7 +125,7 @@ th,td{{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}
 .kpi b{{display:block;font-size:26px;color:#1f4e79}} .kpi small{{color:#555}} .flow{{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:8px 0}}
 .step{{flex:1 1 150px;border:1px solid #c9d6e3;background:#f7fafd;padding:8px 10px;font-size:13.5px}} .step b{{display:block;color:#1f4e79}}
 </style></head><body>
-<h1>Placing survivors on the grief journey from their logs works best when the classifier learns from labeled logs</h1>
+<h1>Mock-data result: placing survivors on the grief journey from their logs works best when the classifier learns from labeled logs</h1>
 <p class="sub">A mock-data rebuild of the TAPS journey-mapping project from the Purdue Data4Good Datathon &middot; team BESH Consulting (Bennett Frohock, Edgar Castillo, Srikaran Anand, Josias Hernandez Perez)</p>
 <div class="notice"><b>Mock data only.</b> The original project used real survivor surveys and case logs from TAPS. Those contain personal information and cannot be shared, so every survey answer, log entry and survivor in this repository is synthetic. Results that come from the real data are quoted from the team's poster and cannot be reproduced here. Results labeled &ldquo;mock&rdquo; describe this synthetic setup, not real-world accuracy.</div>
 
@@ -139,6 +139,15 @@ th,td{{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}
 <div class="kpi"><b>{real['correct']} of {real['logs']}</b>real logs placed correctly<br><small>{real['accuracy'] * 100:.0f}%, 95% interval {lo:.0f}&ndash;{hi:.0f}%; reported</small></div>
 <div class="kpi"><b>{st['accuracy'] * 100:.0f}% &rarr; {lt['accuracy'] * 100:.0f}%</b>mock accuracy, survey-trained vs log-trained<br><small>held-out mock survivors</small></div>
 </div>
+
+<h2>What the team did, and what this rebuild adds</h2>
+<table><thead><tr><th></th><th>The team (Data4Good, real data)</th><th>This rebuild (mock data)</th></tr></thead><tbody>
+<tr><td>Data</td><td>Real TAPS surveys and communication logs (private)</td><td>Synthetic surveys, logs and survivors from a generator</td></tr>
+<tr><td>Reading the logs</td><td>A language model rated the survey items from each survivor's messages</td><td>An offline keyword reader stands in; the model code is included but was not run</td></tr>
+<tr><td>Phase classifier</td><td>Random forest on 9 survey variables and one engineered feature</td><td>Random forest on the 9 variables plus a composite average</td></tr>
+<tr><td>Evidence</td><td>Weighted F1 0.94; 19 of 30 hand-checked logs placed correctly</td><td>Weighted F1 0.73, a log-trained comparison, and held-out survivors</td></tr>
+</tbody></table>
+<p>The two columns are not comparable. The rebuild does not reproduce the team's results.</p>
 
 <h2>1. The design: from an inbox to a journey map</h2>
 <p class="exh">Exhibit 1: Pipeline</p>
