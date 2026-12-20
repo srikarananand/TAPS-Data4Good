@@ -6,6 +6,8 @@
 
 **Report:** `docs/index.html` (enable GitHub Pages on `/docs`). **Portfolio:** https://srikarananand.github.io/
 
+**Journey map and staff recommendations:** [`docs/journey-map.md`](docs/journey-map.md).
+
 ## What the team did, and what this rebuild adds
 
 | | What the team did (Data4Good, real data) | What this rebuild adds (mock data) |
